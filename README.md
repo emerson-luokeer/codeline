@@ -59,13 +59,13 @@ That is the outline. The full method — the complete rules of each movement, th
 
 CodeLine is one of four skills built together, on the same method spine:
 
-- **VivoMap** — the living map that links the construction's decisions, screens, and functions. (repository: [emerson-luokeer/vivomap](https://github.com/emerson-luokeer/vivomap) on GitHub · on Agensi as *VivoMap*)
-- **CodeLine** — Programming: the machinery — how code is born, is controlled, runs, and is assembled into an application.
-- **DataKeep** — Back-end: where data lives with guarantees, and through which everything goes live.
-- **GlassData** — Front-end: the interface — whole websites that present data, with tables, charts, and panels as the core.
-- **VivoPlant** — The complete package: the four together, mounted and checked against each other. (repository: [emerson-luokeer/vivoplant](https://github.com/emerson-luokeer/vivoplant) on GitHub · on Agensi as *VivoPlant*)
+- **VivoMap** — the living map that links the construction's decisions, screens, and functions. (repository: [emerson-luokeer/vivomap](https://github.com/emerson-luokeer/vivomap) on GitHub · [VivoMap on Agensi](https://agensi.io/skills/vivomap))
+- **CodeLine** — Programming: the machinery — how code is born, is controlled, runs, and is assembled into an application. ([CodeLine on Agensi](https://agensi.io/skills/codeline))
+- **DataKeep** — Back-end: where data lives with guarantees, and through which everything goes live. (repository: [emerson-luokeer/datakeep](https://github.com/emerson-luokeer/datakeep) on GitHub · [DataKeep on Agensi](https://agensi.io/skills/datakeep))
+- **GlassData** — Front-end: the interface — whole websites that present data, with tables, charts, and panels as the core. (repository: [emerson-luokeer/glassdata](https://github.com/emerson-luokeer/glassdata) on GitHub · [GlassData on Agensi](https://agensi.io/skills/glassdata))
+- **VivoPlant** — The complete package: the four together, mounted and checked against each other. (repository: [emerson-luokeer/vivoplant](https://github.com/emerson-luokeer/vivoplant) on GitHub · [VivoPlant on Agensi](https://agensi.io/skills/vivoplant))
 
-Each one is complete on its own. Together, they hand work to each other through declared contracts — and the map keeps the whole set visible. The sisters' own showcases open here as each one is published. To complete the set from CodeLine, the order is **VivoMap**, then **DataKeep**, then **GlassData** — and all four together form **VivoPlant**, the complete package.
+Each one is complete on its own. Together, they hand work to each other through declared contracts — and the map keeps the whole set visible. Every sister's showcase and store page are linked above. To complete the set from CodeLine, the order is **VivoMap**, then **DataKeep**, then **GlassData** — and all four together form **VivoPlant**, the complete package.
 
 ## Declared limits
 

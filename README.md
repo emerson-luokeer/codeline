@@ -2,6 +2,8 @@
 
 **The machinery of a full-stack application — code born designed, not improvised: foundation before code, contract before implementation, and a gate that checks the built artifact, never the report about it.**
 
+**Get the complete edition on Agensi:** [https://agensi.io/skills/codeline](https://agensi.io/skills/codeline)
+
 ## In plain words
 
 Most applications built with an AI agent fail from the inside. The code works — in the demo, on the author's machine, on the first day. Then the months arrive: a file that does everything, business rules scattered across routes, a secret committed in week one, a version history nobody can read, and a deploy that only one machine knows how to reproduce.
